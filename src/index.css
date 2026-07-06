@@ -1,0 +1,13 @@
+@import './styles/globals.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
