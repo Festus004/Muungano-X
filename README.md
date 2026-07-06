@@ -32,7 +32,7 @@ Follow these steps to set up the Muungano-X development environment locally:
 
 1. **Clone the repository:**
    bash
-   git clone [https://github.com/festuserick4/Muungano-X.git](https://github.com/festuserick4/Muungano-X.git)
+   git clone [https://github.com/festuserick4/Muungano-X.git](https://github.com/Festus004/Muungano-X.git)
    cd Muungano-X
 Install frontend dependencies:
 
